@@ -1,0 +1,13 @@
+dist/
+node_modules/
+postgres_data/
+.env
+.env.*
+.DS_Store
+.idea/
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+
